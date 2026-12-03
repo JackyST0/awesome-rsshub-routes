@@ -8,7 +8,9 @@
   <img src="assets/banner.svg" alt="Awesome RSSHub Routes" width="100%">
 </p>
 
-**中文** | [English](./README.md)
+<p align="center">
+  <strong>中文</strong> | <a href="./README.md">English</a>
+</p>
 
 > 实用的 RSS 订阅源目录，收录官方 RSS 与 RSSHub 路由，支持在线浏览、OPML 导入和可用性检查。
 

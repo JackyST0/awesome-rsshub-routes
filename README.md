@@ -8,7 +8,9 @@
   <img src="assets/banner.svg" alt="Awesome RSSHub Routes" width="100%">
 </p>
 
-[中文](./readme-zh.md) | **English**
+<p align="center">
+  <a href="./readme-zh.md">中文</a> | <strong>English</strong>
+</p>
 
 > A practical directory of official RSS feeds and RSSHub routes, with online browsing, OPML import, and feed health checks.
 
