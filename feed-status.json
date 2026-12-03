@@ -1,10 +1,10 @@
 {
-  "checkTime": "2026-11-30 18:59:01 (北京时间)",
+  "checkTime": "2026-12-03 13:42:28 (北京时间)",
   "total": 105,
-  "valid": 100,
+  "valid": 101,
   "limited": 4,
-  "invalid": 1,
-  "successRate": "95.2%",
+  "invalid": 0,
+  "successRate": "96.2%",
   "feeds": [
     {
       "name": "OpenAI 博客",
@@ -39,11 +39,11 @@
     {
       "name": "AIHOT 日报",
       "url": "https://aihot.news/feed/daily.xml",
-      "status": "invalid",
-      "valid": false,
+      "status": "valid",
+      "valid": true,
       "limited": false,
-      "statusCode": 406,
-      "error": "HTTP 406",
+      "statusCode": 200,
+      "error": null,
       "finalUrl": "https://aihot.news/feed/daily.xml"
     },
     {
@@ -774,7 +774,7 @@
       "limited": false,
       "statusCode": 200,
       "error": null,
-      "finalUrl": "https://github.blog/feed/"
+      "finalUrl": "https://blog.github.com/feed/"
     },
     {
       "name": "GitHub Changelog",
@@ -784,7 +784,7 @@
       "limited": false,
       "statusCode": 200,
       "error": null,
-      "finalUrl": "https://github.blog/changelog/feed/"
+      "finalUrl": "https://blog.github.com/changelog/feed/"
     },
     {
       "name": "GitHub Copilot Changelog",
@@ -794,7 +794,7 @@
       "limited": false,
       "statusCode": 200,
       "error": null,
-      "finalUrl": "https://github.blog/changelog/label/copilot/feed/"
+      "finalUrl": "https://blog.github.com/changelog/feed/"
     },
     {
       "name": "Netflix Tech Blog",
