@@ -115,6 +115,7 @@ function requestFeed(url, { timeout = DEFAULT_TIMEOUT, redirects = 0, agent = cr
       agent,
       headers: {
         Accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml, */*',
+        'Accept-Encoding': 'gzip, br',
         'Accept-Language': 'zh-CN,zh;q=0.9,en;q=0.8',
         'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
       },

@@ -151,16 +151,25 @@ test('requestFeed exposes a valid RSS response', async () => {
   server.close();
 });
 
-test('requestFeed decodes compressed RSS responses', async () => {
-  const { server, url } = await startServer((_request, response) => {
-    response.writeHead(200, {
-      'Content-Encoding': 'gzip',
-      'Content-Type': 'application/rss+xml',
+for (const [encoding, compress] of Object.entries({ gzip: zlib.gzipSync, br: zlib.brotliCompressSync })) {
+  test(`fetches feeds that require ${encoding} compression`, async (context) => {
+    const { server, url } = await startServer((request, response) => {
+      const accepted = (request.headers['accept-encoding'] || '').split(',').map(value => value.trim());
+      if (!accepted.includes(encoding)) {
+        response.writeHead(406);
+        response.end();
+        return;
+      }
+      response.writeHead(200, {
+        'Content-Encoding': encoding,
+        'Content-Type': 'application/rss+xml',
+      });
+      response.end(compress(RSS));
     });
-    response.end(zlib.gzipSync(RSS));
-  });
+    context.after(() => server.close());
 
-  const result = await checkUrl(`${url}/feed`, { timeout: 1000, retryDelay: 0 });
-  assert.equal(result.status, 'valid');
-  server.close();
-});
+    const result = await checkUrl(`${url}/feed`, { agent: false, timeout: 1000, retryDelay: 0 });
+    assert.equal(result.statusCode, 200);
+    assert.equal(result.status, 'valid');
+  });
+}
