@@ -91,6 +91,8 @@ AI company blogs, research papers, tools and products.
 | OpenClaw Releases    | `https://github.com/openclaw/openclaw/releases.atom` | OpenClaw release updates      |
 | OpenClaw Commits     | `https://github.com/openclaw/openclaw/commits/main.atom` | Main branch activity         |
 | Simon Willison's Blog | `https://simonwillison.net/atom/everything/`  | LLM insights, Django co-creator    |
+| Tivrin AI/ML Verified Jobs | `https://tivrin.com/feeds/rss/ai-ml` | Daily direct-employer AI & ML roles (RSS/Atom/JSON) |
+
 
 #### AI Coding and Agent Tools
 
