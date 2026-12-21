@@ -1,10 +1,10 @@
 {
-  "checkTime": "2026-12-15 00:48:19 (北京时间)",
+  "checkTime": "2026-12-21 16:21:41 (北京时间)",
   "total": 105,
-  "valid": 101,
-  "limited": 4,
+  "valid": 99,
+  "limited": 6,
   "invalid": 0,
-  "successRate": "96.2%",
+  "successRate": "94.3%",
   "feeds": [
     {
       "name": "OpenAI 博客",
@@ -99,21 +99,21 @@
     {
       "name": "Hacker News LLM",
       "url": "https://hnrss.org/newest?q=LLM",
-      "status": "valid",
-      "valid": true,
-      "limited": false,
-      "statusCode": 200,
-      "error": null,
+      "status": "limited",
+      "valid": false,
+      "limited": true,
+      "statusCode": 502,
+      "error": "HTTP 502",
       "finalUrl": "https://hnrss.org/newest?q=LLM"
     },
     {
       "name": "Hacker News OpenClaw",
       "url": "https://hnrss.org/newest?q=OpenClaw",
-      "status": "valid",
-      "valid": true,
-      "limited": false,
-      "statusCode": 200,
-      "error": null,
+      "status": "limited",
+      "valid": false,
+      "limited": true,
+      "statusCode": 502,
+      "error": "HTTP 502",
       "finalUrl": "https://hnrss.org/newest?q=OpenClaw"
     },
     {
