@@ -192,6 +192,7 @@
 | 名称 | 订阅地址 | 说明 |
 |------|----------|------|
 | IT之家 | `https://www.ithome.com/rss/` | IT 资讯全文 |
+| 金融热榜 (FinHot) | `https://finhot.wangdada8208.xyz/zh/feed.xml` | 中外金融热点精选摘要（英文版 `/en/feed.xml`），按事件聚合并保留原文链接 |
 
 > 💡 建议在 RSS 阅读器中配置标题关键词过滤去广告
 

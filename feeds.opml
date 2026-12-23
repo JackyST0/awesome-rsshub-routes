@@ -55,6 +55,7 @@
     <!-- 新闻资讯 -->
     <outline text="📰 新闻资讯" title="新闻资讯">
       <outline type="rss" text="IT之家" title="IT之家" xmlUrl="https://www.ithome.com/rss/"/>
+      <outline type="rss" text="金融热榜 (FinHot)" title="金融热榜 (FinHot)" xmlUrl="https://finhot.wangdada8208.xyz/zh/feed.xml" htmlUrl="https://finhot.wangdada8208.xyz/zh"/>
     </outline>
 
     <!-- 科技媒体 -->

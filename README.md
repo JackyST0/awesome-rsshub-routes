@@ -179,6 +179,7 @@ Built on Discourse with native RSS support.
 | Name   | Feed URL                      | Description       |
 | ------ | ----------------------------- | ----------------- |
 | ITHome | `https://www.ithome.com/rss/` | IT news full-text |
+| FinHot | `https://finhot.wangdada8208.xyz/en/feed.xml` | Curated China and global financial news digest (English; Chinese feed at `/zh/feed.xml`), clustered by story with source links |
 
 ### Tech Media
 
