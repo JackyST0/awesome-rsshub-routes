@@ -75,6 +75,7 @@ AI company blogs, research papers, tools and products.
 | ---------------------- | --------------------------------- | ------------ |
 | AIHOT Daily Brief | `https://aihot.news/feed/daily.xml` | Chinese AI news aggregation with source links |
 | AnyMsgs (听说了吗？) | `https://anymesgs.com/rss.xml` | Chinese AI news explained with visuals, analogies, and RSS |
+| Lynx Tech Blog (Lynx 的技术博客) | `https://blog.lynxflow.co/index.xml` | Bilingual AI engineering, LLM releases, open-source tools, and deep-research benchmarks |
 | arXiv AI               | `https://rss.arxiv.org/rss/cs.AI` | AI preprints |
 | arXiv Machine Learning | `https://rss.arxiv.org/rss/cs.LG` | ML papers    |
 | arXiv NLP              | `https://rss.arxiv.org/rss/cs.CL` | NLP papers   |

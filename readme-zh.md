@@ -78,6 +78,7 @@
 |------|----------|------|
 | AIHOT 日报 | `https://aihot.news/feed/daily.xml` | 中文 AI 动态聚合日报，保留原文链接 |
 | 听说了吗？ | `https://anymesgs.com/rss.xml` | 中文 AI 资讯可视化解读（动图/交互/类比），提供 RSS |
+| Lynx 的技术博客 | `https://blog.lynxflow.co/index.xml` | 中英双语 AI 工程、模型发布、开源工具与原创深度研究博客（8,626 篇含 140 篇深度研究） |
 | arXiv AI | `https://rss.arxiv.org/rss/cs.AI` | AI 论文预印本 |
 | arXiv 机器学习 | `https://rss.arxiv.org/rss/cs.LG` | 机器学习论文 |
 | arXiv NLP | `https://rss.arxiv.org/rss/cs.CL` | 自然语言处理 |
