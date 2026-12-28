@@ -150,6 +150,11 @@
       <outline type="rss" text="arXiv 计算机视觉" title="arXiv 计算机视觉" xmlUrl="https://rss.arxiv.org/rss/cs.CV"/>
     </outline>
 
+    <!-- 健康医学 -->
+    <outline text="🏥 健康医学" title="健康医学">
+      <outline type="rss" text="Health Vietnam · Tiếng Việt" title="Health Vietnam · Tiếng Việt" xmlUrl="https://healthvietnam.com/feed.xml" htmlUrl="https://healthvietnam.com/"/>
+    </outline>
+
     <!-- RSS 工具更新 -->
     <outline text="🔧 RSS 工具更新" title="RSS 工具更新">
       <outline type="rss" text="RSSHub Releases" title="RSSHub Releases" xmlUrl="https://github.com/DIYgod/RSSHub/releases.atom"/>

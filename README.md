@@ -43,6 +43,7 @@ This repository is designed as a usable feed directory rather than a traditional
   - [Tech Newsletters](#tech-newsletters)
   - [Developer Tool Release Tracking](#developer-tool-release-tracking)
   - [Academic Papers](#academic-papers)
+  - [Health & Medicine](#health--medicine)
 - [RSSHub Routes](#rsshub-routes)
   - [Social Media](#social-media)
   - [Tech Communities via RSSHub](#tech-communities-via-rsshub)
@@ -296,6 +297,14 @@ Academic journals and preprints.
 | --------------------- | ----------------------------------- | -------------- |
 | Nature                | `https://www.nature.com/nature.rss` | Nature journal |
 | arXiv Computer Vision | `https://rss.arxiv.org/rss/cs.CV`   | CV preprints   |
+
+### Health & Medicine
+
+Evidence-based medical guides and health publications.
+
+| Name                         | Feed URL                           | Description                                                                   |
+| ---------------------------- | ---------------------------------- | ----------------------------------------------------------------------------- |
+| Health Vietnam (Tiếng Việt)  | `https://healthvietnam.com/feed.xml` | Vietnamese medical & health guides (Atom feed; educational reference only)    |
 
 ## RSSHub Routes
 
