@@ -424,6 +424,7 @@ Subscribe to version updates of your favorite RSS tools.
 | [RSSHub Documentation](https://docs.rsshub.app/)           | Route lookup and deployment.     |
 | [ALL-about-RSS](https://github.com/AboutRSS/ALL-about-RSS) | Comprehensive RSS resource list. |
 | [RSS Guide on SSPAI](https://sspai.com/post/56391)         | RSS beginner guide (Chinese).    |
+| [Reddit RSS migration checker by UpvotePulse](https://upvotepulse.com/tools/rss-migration-checker/) | Identify subreddit, search and user feeds in the browser and map them to API requests. Private Atom delivery requires a paid plan. |
 | [YouTube Channel Feed Guide by Brew](https://getbrew.app/blog/youtube-rss-feed/) | Find channel IDs, verify native Atom feeds, and troubleshoot empty responses. |
 
 ## How to Use
